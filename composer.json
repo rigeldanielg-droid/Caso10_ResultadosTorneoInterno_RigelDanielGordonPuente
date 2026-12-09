@@ -1,0 +1,21 @@
+{
+    "name": "rigel/caso10-torneo-interno",
+    "description": "Caso 10 - Resultados de un torneo interno (IESTP Benjamin Franklin - Taller de Programacion Web)",
+    "type": "project",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Rigel (DNI: 73326278)"
+        }
+    ],
+    "require": {
+        "php": ">=8.0",
+        "ext-pdo": "*",
+        "ext-pdo_mysql": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "TorneoInterno\\": "src/"
+        }
+    }
+}
